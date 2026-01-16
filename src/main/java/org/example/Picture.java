@@ -63,5 +63,5 @@ public class Picture{
             Logger.getLogger(Picture.class.getName()).log(Level.SEVERE, null, ex);
         }
     }
-
+/// Обещаю вернуться к тебе, чувачок :)
 }
